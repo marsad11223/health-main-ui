@@ -1,0 +1,33 @@
+### Create Shift Request
+POST http://localhost:3000/api/facility/management/shifts
+Accept: application/json
+Content-Type: application/json
+
+{
+    "department": 101,
+    "startTime": "15:30",
+    "startDate": "2025-02-15",
+    "endTime": "17:00",
+    "endDate": "2025-02-15",
+    "assignees": [1, 2],
+    "shiftNote": "Test shift"
+}
+
+### Get All Shifts Request
+GET http://localhost:3000/api/facility/management/shifts
+    ?date=2025-02-17
+    &search=
+    &range=weekly
+
+### Get Dashboard Overview
+GET http://localhost:3000/api/dashboard-overview
+    ?metric=shifts
+    &licensed=false
+
+### Get Pre Auth Health Insurances
+GET http://localhost:3000/api/facility-owner/management/health/insurance
+?insuranceType=preAuth
+
+
+### GET ALL CHAT MESSAGES
+GET http://localhost:3000/api/chat/1 

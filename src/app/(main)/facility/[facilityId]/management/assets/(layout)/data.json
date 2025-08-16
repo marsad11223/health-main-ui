@@ -1,0 +1,20 @@
+[
+    {
+        "serialNumber": "3687192",
+        "assetName": "MRI Scanner",
+        "assetCategory": "Equipment",
+        "assetType": "Diagnostic Imaging"
+    },
+    {
+        "serialNumber": "1234567",
+        "assetName": "X-Ray Machine",
+        "assetCategory": "Equipment",
+        "assetType": "Radiology"
+    },
+    {
+        "serialNumber": "9876543",
+        "assetName": "Ultrasound Device",
+        "assetCategory": "Equipment",
+        "assetType": "Sonography"
+    }
+]

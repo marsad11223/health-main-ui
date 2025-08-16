@@ -1,0 +1,268 @@
+export const ROUTES = {
+    authentication: {
+        login: '/login',
+        navigation: '/navigation',
+        register: '/register',
+        loginVerification: '/login-verification',
+        idVerification: '/id-verification',
+        registrationVerification: '/registration-verification',
+        registrationComplete: '/registration-complete',
+        verificationComplete: '/verification-complete',
+        resetPassword: '/reset-password',
+    },
+    facility: {
+        dashboard: (id: string) => ({
+            settings: {
+                home: `/facility/${id}/settings`,
+                notifications: `/facility/${id}/settings/notifications`,
+                security: `/facility/${id}/settings/security`,
+                clusters: `/facility/${id}/settings/clusters`,
+                assets: `/facility/${id}/settings/assets`,
+                account: {
+                    me: `/facility/${id}/settings/account/my-profile`,
+                    organization: `/facility/${id}/settings/account/organization`,
+                },
+            },
+            protected: `/facility/${id}`,
+            home: `/facility/${id}/home`,
+            notifications: `/facility/${id}/notifications`,
+            dashboardOverview: (statsId: string) =>
+                `/facility/${id}/home/overview/${statsId}`,
+            management: {
+                employeeDetails: `/facility/${id}/management/employee-details`,
+                employee: `/facility/${id}/management/employee`,
+                shift: `/facility/${id}/management/shift`,
+                user: `/facility/${id}/management/user`,
+                assets: {
+                    assets: `/facility/${id}/management/assets`,
+                    requisitions: `/facility/${id}/management/assets/requisitions`,
+                    deliveryNotes: `/facility/${id}/management/assets/delivery-notes`,
+                    rma: `/facility/${id}/management/assets/rma`,
+                    suppliers: `/facility/${id}/management/assets/suppliers`,
+                    maintenanceSchedule: `/facility/${id}/management/assets/maintenance-schedules`,
+                    configurations: `/facility/${id}/management/assets/configurations`,
+                },
+                health: {
+                    health: `/facility/${id}/management/health`,
+                    healthDetails: `/facility/${id}/management/health/`,
+                    chps: `/facility/${id}/management/health/chps`,
+                    assets: `/facility/${id}/management/health/assets`,
+                    departments: `/facility/${id}/management/health/departments`,
+                    servicePoints: `/facility/${id}/management/health/service-points`,
+                    birthNotifications: `/facility/${id}/management/health/birth-notifications`,
+                    requisitions: `/facility/${id}/management/health/requisitions`,
+                },
+                financial: {
+                    contracting: `/facility/${id}/management/financial`,
+                    banks: `/facility/${id}/management/financial/banks`,
+                    claims: `/facility/${id}/management/financial/claims`,
+                    payments: `/facility/${id}/management/financial/payments`,
+                    statements: `/facility/${id}/management/financial/statements`,
+                    funds: `/facility/${id}/management/financial/funds`,
+                },
+
+                payments: `/facility/${id}/management/financial/payments`,
+                claimDetails: `/facility/${id}/management/financial/claims/1`,
+                paymentDetails: `/facility/${id}/management/financial/payments/1`,
+            },
+            afyapay: {
+                home: `/facility/${id}/afyapay`,
+                linkedAccounts: `/facility/${id}/afyapay/linked-accounts`,
+                payments: `/facility/${id}/afyapay/payments`,
+                settings: `/facility/${id}/afyapay/settings`,
+                allTransactions: `/facility/${id}/afyapay/all-transactions`,
+            },
+            payForService: `/facility/${id}/pay-for-service`,
+            premiumServices: `/facility/${id}/premium-services`,
+            account: {
+                me: `/facility/${id}/account/me`,
+                organization: `/facility/${id}/account/organization`,
+            },
+        }),
+    },
+    facilityOwner: {
+        dashboard: (id: string) => ({
+            settings: {
+                home: `/facility-owner/${id}/settings`,
+                notifications: `/facility-owner/${id}/settings/notifications`,
+                security: `/facility-owner/${id}/settings/security`,
+                activityLogs: `/facility-owner/${id}/settings/security/activity-logs`,
+                clusters: `/facility-owner/${id}/settings/clusters`,
+                assets: `/facility-owner/${id}/settings/assets`,
+                account: {
+                    me: `/facility-owner/${id}/settings/account/my-profile`,
+                    organization: `/facility-owner/${id}/settings/account/organization`,
+                },
+            },
+            protected: `/facility-owner/${id}`,
+            home: `/facility-owner/${id}/home`,
+            user: `/facility-owner/${id}/user`,
+            notifications: `/facility-owner/${id}/notifications`,
+            management: {
+                personnel: {
+                    // will update
+                    health: `/facility-owner/${id}/management/personnel`,
+                },
+                facility: `/facility-owner/${id}/management/facility`,
+
+                health: {
+                    health: `/facility-owner/${id}/management/health`,
+                    affiliationReport: `/facility-owner/${id}/management/health/affiliation-report`,
+                    chps: `/facility-owner/${id}/management/health/chps`,
+                    facilities: `/facility-owner/${id}/management/health/facilities`,
+                    servicePoints: `/facility-owner/${id}/management/health/service-points`,
+                    insurance: `/facility-owner/${id}/management/health/insurance`,
+                    assets: `/facility-owner/${id}/management/health/assets`,
+                    requisitions: `/facility-owner/${id}/management/health/requisitions`,
+                },
+                financial: {
+                    banks: `/facility-owner/${id}/management/financial/banks`,
+                    claims: `/facility-owner/${id}/management/financial/claims`,
+                    payments: `/facility-owner/${id}/management/financial/payments`,
+                    statements: `/facility-owner/${id}/management/financial/statements`,
+                    funds: `/facility-owner/${id}/management/financial/funds`,
+                    contracting: {
+                        home: `/facility-owner/${id}/management/financial`,
+                        authority: `/facility-owner/${id}/management/financial/contracting/authority`,
+                        terms: `/facility-owner/${id}/management/financial/contracting/terms`,
+                        addFacility: `/facility-owner/${id}/management/financial/contracting/add-facility`,
+                        addAccount: `/facility-owner/${id}/management/financial/contracting/add-account`,
+                        addContract: `/facility-owner/${id}/management/financial/contracting/add-contract`,
+                        services: `/facility-owner/${id}/management/financial/contracting/services`,
+                        summary: `/facility-owner/${id}/management/financial/contracting/summary`,
+                        contractSuccess: `/facility-owner/${id}/management/financial/contracting/contract-successful`,
+                    },
+                },
+                assets: {
+                    assets: `/facility-owner/${id}/management/assets`,
+                    requisitions: `/facility-owner/${id}/management/assets/requisitions`,
+                    deliveryNotes: `/facility-owner/${id}/management/assets/delivery-notes`,
+                    rma: `/facility-owner/${id}/management/assets/rma`,
+                    suppliers: `/facility-owner/${id}/management/assets/suppliers`,
+                    maintenanceSchedule: `/facility-owner/${id}/management/assets/maintenance-schedules`,
+                    configurations: `/facility-owner/${id}/management/assets/configurations`,
+                },
+                preAuthInsurance: (id: string) =>
+                    `/facility-owner/${id}/management/health/insurance/pre-auth/${id}`,
+                claimsInsurance: (id: string) =>
+                    `/facility-owner/${id}/management/health/insurance/claims/${id}`,
+                employeeDetails: `/facility-owner/${id}/management/personnel`,
+                claims: `/facility-owner/${id}/management/financial/claims`,
+                claimDetails: `/facility-owner/${id}/management/financial/claims/1`,
+                payments: `/facility-owner/${id}/management/financial/payments`,
+                paymentDetails: `/facility-owner/${id}/management/financial/payments/1`,
+            },
+            afyapay: {
+                home: `/facility-owner/${id}/afyapay`,
+                linkedAccounts: `/facility-owner/${id}/afyapay/linked-accounts`,
+                payments: `/facility-owner/${id}/afyapay/payments`,
+                settings: `/facility-owner/${id}/afyapay/settings`,
+                allTransactions: `/facility-owner/${id}/afyapay/all-transactions`,
+            },
+            payForService: `/facility-owner/${id}/pay-for-service`,
+            premiumServices: `/facility-owner/${id}/premium-services`,
+            account: {
+                me: `/facility-owner/${id}/account/me`,
+                organization: `/facility-owner/${id}/account/organization`,
+            },
+        }),
+    },
+    regulator: {
+        dashboard: (id: string) => ({
+            protected: `/regulators/${id}`,
+            home: `/regulators/${id}/home`,
+            userRoles: `/regulators/${id}/user-role`,
+            regulatorSettings: `/regulators/${id}/regulators-settings`,
+            licenseDetails: `/regulators/${id}/license-management/1`,
+            account: {
+                me: `/regulators/${id}/account/me`,
+                organization: `/regulators/${id}/account/organization`,
+            },
+            licenseManagement: {
+                healthProfessionals: `/regulators/${id}/license`,
+                healthFacilities: `/regulators/${id}/license/health`,
+                educationFacilities: `/regulators/${id}/license/education`,
+                cpdProviders: `/regulators/${id}/license/cpd`,
+            },
+            notification: {
+                notifications: `/regulators/${id}/notifications`,
+                sentNotifications: `/regulators/${id}/notifications/sent-notification`,
+            },
+        }),
+    },
+    professionals: {
+        dashboard: (id: string) => ({
+            settings: {
+                notifications: `/professionals/${id}/settings/notifications`,
+                security: `/professionals/${id}/settings/security`,
+                personalSettings: `/professionals/${id}/settings`,
+                activity: `/professionals/${id}/settings/activity`,
+            },
+            home: `/professionals/${id}/home`,
+            shift: `/professionals/${id}/shift`,
+            profile: {
+                employmentManagement: `/professionals/${id}/profile`,
+                licenseManagement: `/professionals/${id}/profile/license`,
+                cpdAccreditation: `/professionals/${id}/profile/cpd`,
+                educationManagement: `/professionals/${id}/profile/education`,
+            },
+            licenseDetails: (licenseId: string) =>
+                `/professionals/${id}/profile/license/${licenseId}`,
+            afyapay: {
+                home: `/professionals/${id}/afyapay`,
+                linkedAccounts: `/professionals/${id}/afyapay/linked-accounts`,
+                payments: `/professionals/${id}/afyapay/payments`,
+                settings: `/professionals/${id}/afyapay/settings`,
+                allTransactions: `/professionals/${id}/afyapay/all-transactions`,
+            },
+            chat: `/professionals/${id}/chat`,
+        }),
+    },
+    moh: {
+        dashboard: (id: string) => ({
+            protected: `/moh/${id}`,
+            home: `/moh/${id}/home`,
+            regulators: `/moh/${id}/regulators`,
+            facilities: `/moh/${id}/facilities`,
+            professionals: `/moh/${id}/professionals`,
+            professionalsDetails: `/moh/${id}/professionals/1`,
+            universalSettings: `/moh/${id}/universal-settings`,
+            userManagement: `/moh/${id}/user-management`,
+            healthProfessioals: `/moh/${id}/universal-settings/health`,
+            facilityClassifications: `/moh/${id}/universal-settings/facility`,
+            facilityLevels: `/moh/${id}/universal-settings/facility/levels`,
+            professioanlCadres: `/moh/${id}/universal-settings/health`,
+            professionalQualification: `/moh/${id}/universal-settings/health/qualification`,
+            overview: `/moh/${id}/home/overview/`,
+            notifications: `/moh/${id}/notifications`,
+            programs: {
+                uhc: {
+                    devices: `/moh/${id}/programs/uhc/devices`,
+                    deviceDetails: (deviceId: string) =>
+                        `/moh/${id}/programs/uhc/devices/${deviceId}`,
+                    requisitions: `/moh/${id}/programs/uhc/requisitions`,
+                    purchaseOrders: `/moh/${id}/programs/uhc/purchase-orders`,
+                    deliveryNotes: `/moh/${id}/programs/uhc/delivery-notes`,
+                    maintenance: `/moh/${id}/programs/uhc/maintenance`,
+                    sub_counties: `/moh/${id}/programs/uhc/sub-counties`,
+                },
+            },
+        }),
+        regulators: (id: string) => ({
+            home: `/moh/${id}/regulators`,
+            regulators: `/moh/${id}/regulators/${id}`,
+            profile: `/moh/${id}/regulators/regulator-profile`,
+        }),
+    },
+};
+
+export const authRoutesMap: Record<string, string[]> = {
+    authentication: [
+        ROUTES.authentication.login,
+        ROUTES.authentication.navigation,
+        ROUTES.authentication.register,
+        ROUTES.authentication.loginVerification,
+        ROUTES.authentication.registrationComplete,
+        ROUTES.authentication.resetPassword,
+    ],
+};

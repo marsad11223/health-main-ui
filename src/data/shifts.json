@@ -1,0 +1,160 @@
+[
+    {
+        "id": 1,
+        "department": 101,
+        "startTime": "15:30",
+        "startDate": "2025-01-10",
+        "endTime": "16:00",
+        "endDate": "2025-01-10",
+        "assignees": [1, 2],
+        "shiftNote": "Morning shift"
+    },
+    {
+        "id": 2,
+        "department": 101,
+        "startTime": "15:30",
+        "startDate": "2025-02-15",
+        "endTime": "17:00",
+        "endDate": "2025-02-15",
+        "assignees": [1, 2],
+        "shiftNote": "Test shift"
+    },
+    {
+        "id": 3,
+        "department": 2,
+        "startTime": "05:04",
+        "startDate": "2025-02-14",
+        "endTime": "08:14",
+        "endDate": "2025-02-14",
+        "assignees": [1],
+        "shiftNote": "Est quasi voluptas "
+    },
+    {
+        "id": 4,
+        "department": 2,
+        "startTime": "14:02",
+        "startDate": "2025-02-15",
+        "endTime": "15:02",
+        "endDate": "2025-02-15",
+        "assignees": [2],
+        "shiftNote": "New shift for james."
+    },
+    {
+        "id": 5,
+        "department": 1,
+        "startTime": "01:04",
+        "startDate": "2025-02-16",
+        "endTime": "01:30",
+        "endDate": "2025-02-16",
+        "assignees": [3],
+        "shiftNote": "Night shift for Janet."
+    },
+    {
+        "id": 6,
+        "department": 1,
+        "startTime": "22:03",
+        "startDate": "2025-03-03",
+        "endTime": "23:02",
+        "endDate": "2025-03-03",
+        "assignees": [4],
+        "shiftNote": "dfgdfgdfg",
+        "start": "2025-03-03T17:03:00.000Z",
+        "end": "2025-03-03T18:02:00.000Z"
+    },
+    {
+        "id": 7,
+        "department": 2,
+        "startTime": "11:26",
+        "startDate": "2025-04-25",
+        "endTime": "11:27",
+        "endDate": "2025-04-24",
+        "assignees": [4],
+        "shiftNote": "hffhh",
+        "start": "2025-04-25T06:26:00.000Z",
+        "end": "2025-04-24T06:27:00.000Z"
+    },
+    {
+        "id": 8,
+        "department": 2,
+        "startTime": "11:25",
+        "startDate": "2025-04-16",
+        "endTime": "11:50",
+        "endDate": "2025-04-16",
+        "assignees": [1],
+        "shiftNote": "lol",
+        "start": "2025-04-16T06:25:00.000Z",
+        "end": "2025-04-16T06:50:00.000Z"
+    },
+    {
+        "id": 9,
+        "department": 1,
+        "startTime": "18:00",
+        "startDate": "2025-04-16",
+        "endTime": "20:00",
+        "endDate": "2025-04-16",
+        "assignees": [1],
+        "shiftNote": "Hello",
+        "start": "2025-04-16T13:00:00.000Z",
+        "end": "2025-04-16T15:00:00.000Z"
+    },
+    {
+        "id": 10,
+        "department": 2,
+        "startTime": "03:00",
+        "startDate": "2025-04-17",
+        "endTime": "05:16",
+        "endDate": "2025-04-17",
+        "assignees": [1],
+        "shiftNote": "HELLO",
+        "start": "2025-04-16T22:00:00.000Z",
+        "end": "2025-04-17T00:16:00.000Z"
+    },
+    {
+        "id": 11,
+        "department": 3,
+        "startTime": "06:00",
+        "startDate": "2025-04-17",
+        "endTime": "08:00",
+        "endDate": "2025-04-17",
+        "assignees": [3],
+        "shiftNote": "asa",
+        "start": "2025-04-17T01:00:00.000Z",
+        "end": "2025-04-17T03:00:00.000Z"
+    },
+    {
+        "id": 12,
+        "department": 2,
+        "startTime": "15:00",
+        "startDate": "2025-04-20",
+        "endTime": "16:00",
+        "endDate": "2025-04-20",
+        "assignees": [4],
+        "shiftNote": "dsdsd",
+        "start": "2025-04-20T10:00:00.000Z",
+        "end": "2025-04-20T11:00:00.000Z"
+    },
+    {
+        "id": 13,
+        "department": 2,
+        "startTime": "13:21",
+        "startDate": "2025-04-21",
+        "endTime": "14:25",
+        "endDate": "2025-04-21",
+        "assignees": [4],
+        "shiftNote": "asdadsasd",
+        "start": "2025-04-21T08:21:00.000Z",
+        "end": "2025-04-21T09:25:00.000Z"
+    },
+    {
+        "id": 14,
+        "department": 2,
+        "startTime": "16:31",
+        "startDate": "2025-04-22",
+        "endTime": "16:36",
+        "endDate": "2025-04-22",
+        "assignees": [3],
+        "shiftNote": "Thanks",
+        "start": "2025-04-22T11:31:00.000Z",
+        "end": "2025-04-22T11:36:00.000Z"
+    }
+]
